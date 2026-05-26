@@ -3,7 +3,7 @@
 An IDA Pro script that scans an AArch64 binary for `SVC` instructions, resolves the BSD syscall number from the `X16` register, and presents every result in a rich dockable UI, with per-syscall occurrence navigation and live man-page documentation fetching.
 
 Built for iOS / macOS reverse engineering on IDA Pro 9.x.
-The sole purpose of why I created this was when reverse engineering iOS platforms with anti-tamper measures down to the syscalls. I was bored of printing the syscalls to the console and wanted something that would look reasonable to look at and at the same time fetch live documentation.
+The sole purpose of why I created this was when reverse engineering iOS platforms with anti-tamper measures down to the syscalls. I was bored of printing the syscalls to the console and wanted something reasonable to look at and at the same time fetch live documentation.
 
 This entire ReadMe is AI generated, same with most parts of the script. I had written the base for it and then let Claude Opus 4.7 do its magic to bring everything together with a beautiful user-interface.
 
